@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign Up - Shin's Market</title>
+    <link rel="stylesheet" href="static/css/style.css">
+    <style>
+        .form-title { font-size: 1.4rem; margin-bottom: 0.25rem; }
+        .form-sub { color: var(--text-muted); margin-bottom: 1rem; }
+        .two-col { display:grid; grid-template-columns: 1fr 1fr; gap:0.75rem; }
+        @media (max-width:640px){ .two-col{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+    <canvas id="bgCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+    <div class="top-ribbon">
+        <div class="ribbon-inner">
+            <a href="index.html">Home</a>
+            <a href="#contact">Contact</a>
+            <a href="#about">About</a>
+            <a href="#support">Support</a>
+            <a href="#faqs">FAQs</a>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo">Shin's Market</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Catalog</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="signup.html" class="btn-primary">Sign Up</a></li>
+        </ul>
+    </nav>
+
+    <main class="catalog-container">
+        <div class="form-wrapper">
+            <div class="form-container">
+                <h2 class="form-title">Create your account</h2>
+                <div class="form-sub">Join Shin's Market to save favorites and checkout faster.</div>
+                <form action="auth/signup.php" method="POST">
+                    <div class="two-col">
+                        <div class="form-group">
+                            <label for="username">Username</label>
+                            <input id="username" type="text" name="username" required placeholder="choose a username">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input id="email" type="email" name="email" required placeholder="you@example.com">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input id="password" type="password" name="password" required placeholder="create a password">
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" class="btn-primary">Create account</button>
+                    </div>
+                    <div class="form-note">Already have an account? <a href="login.html">Sign in</a></div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script src="static/js/app.js"></script>
+</body>
+</html>

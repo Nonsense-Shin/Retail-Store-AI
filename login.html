@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login - Shin's Market</title>
+    <link rel="stylesheet" href="static/css/style.css">
+    <style>
+        .form-title { font-size: 1.5rem; margin-bottom: 0.25rem; }
+        .form-sub { color: var(--text-muted); margin-bottom: 1rem; }
+        .input-icon { position: relative; }
+        .input-icon input { padding-left: 2.5rem; }
+        .input-icon .icon { position: absolute; left: 0.6rem; top: 50%; transform: translateY(-50%); color: var(--text-muted); }
+        .btn-row { display:flex; justify-content:space-between; align-items:center; gap:1rem; }
+        .form-note { font-size:0.9rem; color:var(--text-muted); }
+        .btn-primary.clicked { transform: scale(0.98); }
+    </style>
+</head>
+<body>
+    <canvas id="bgCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+    <div class="top-ribbon">
+        <div class="ribbon-inner">
+            <a href="index.html">Home</a>
+            <a href="#contact">Contact</a>
+            <a href="#about">About</a>
+            <a href="#support">Support</a>
+            <a href="#faqs">FAQs</a>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo">Shin's Market</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Catalog</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="signup.html" class="btn-primary">Sign Up</a></li>
+        </ul>
+    </nav>
+
+    <main class="catalog-container">
+        <div class="form-wrapper">
+            <div class="form-container">
+                <h2 class="form-title">Welcome back</h2>
+                <div class="form-sub">Sign in to access your account and orders.</div>
+                <form action="auth/login.php" method="POST">
+                    <div class="form-group input-icon">
+                        <label for="username">Username</label>
+                        <span class="icon">👤</span>
+                        <input id="username" type="text" name="username" required placeholder="your username">
+                    </div>
+                    <div class="form-group input-icon">
+                        <label for="password">Password</label>
+                        <span class="icon">🔒</span>
+                        <input id="password" type="password" name="password" required placeholder="••••••••">
+                    </div>
+                    <div class="form-group btn-row">
+                        <button type="submit" class="btn-primary">Login</button>
+                        <div class="form-note">New here? <a href="signup.html">Create an account</a></div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script src="static/js/app.js"></script>
+</body>
+</html>
